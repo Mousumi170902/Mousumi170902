@@ -11,13 +11,36 @@
 ---
 
 ## 🧠 About Me
-- 💻 Working as a **Full Stack Java Developer at BotMakers**
-- ⚙️ Skilled in **Java, JDBC, Servlets, JSP & Web Development**
-- 🌐 Frontend: HTML, CSS, JavaScript
-- 🛢️ Database: MySQL
+- 🎓 Pursuing **PG-DAC (Advanced Computing)** from CDAC Bangalore
+- 💻 Currently working as a **Full Stack Java Developer Intern at BotMakers**
+- ⚙️ Skilled in **Java, JDBC, Servlets, JSP**
+- 🌐 Strong in **Frontend (HTML, CSS, JavaScript)**
+- 🛢️ Hands-on with **MySQL Database**
+- 🔗 Familiar with Git, GitHub & REST APIs
 - 🚀 Building real-world full stack applications
-- 🎯 Goal: Become a Software Engineer
-- 📍 India
+- 🎯 Aspiring Software Engineer
+- 📍 India  
+
+---
+
+## 💼 Experience
+
+### 💻 Full Stack Java Developer Intern  
+**BotMakers**  
+- Worked on real-world web applications  
+- Developed frontend using HTML, CSS, JavaScript  
+- Built backend using Java (Servlets, JSP)  
+- Integrated database using MySQL  
+- Collaborated on project development  
+
+---
+
+## 🎓 Education
+
+### 🎓 PG-DAC (Advanced Computing)  
+**CDAC Bangalore**  
+- Specialized in Full Stack Development  
+- Focus on Java-based enterprise applications  
 
 ---
 
@@ -28,25 +51,38 @@
 
 ---
 
+
 ## 🚀 Featured Projects
 
-### 🔹 Disaster Management System
-- Emergency alerts system  
-- Resource management  
-
-### 🔹 Shiksha Setu
-- Education platform concept  
-
-### 🔹 OCTANET Project
-- Frontend UI project  
+### 🔹 Disaster Management System  
+🔗 https://github.com/Mousumi170902/Disaster-Management-System  
+- 🚨 Emergency alert & response system  
+- 🗺️ Resource tracking & management  
+- 💻 Built using HTML, CSS, JavaScript  
 
 ---
 
-## 📸 Project Preview
-<p align="center">
-  <img src="https://via.placeholder.com/400x200?text=Your+Project+Screenshot+Here" />
-</p>
+### 🔹 Shiksha Setu  
+🔗 https://github.com/Mousumi170902/Shiksha-Setu  
+- 📚 Education platform concept  
+- 👩‍🎓 Student-teacher interaction system  
+- 💻 Frontend-based project  
 
+---
+
+### 🔹 OCTANET Project  
+🔗 https://github.com/Mousumi170902/OCTANET_AUG  
+- 🎨 Responsive UI design  
+- ⚡ Clean and modern frontend  
+- 💻 Built using HTML, CSS, JavaScript  
+
+---
+
+### 🔹 Java Full Stack Project 
+🔗 https://github.com/Mousumi170902  
+- ⚙️ Built using Java (Servlets, JSP)  
+- 🛢️ MySQL database integration  
+- 🌐 Full stack web application  
 ---
 
 ## 📊 GitHub Stats
