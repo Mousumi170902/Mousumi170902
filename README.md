@@ -11,11 +11,13 @@
 ---
 
 ## 🧠 About Me
-- 💻 Passionate about **Web Development**
-- 🚀 Currently learning **Full Stack (MERN)**
-- 🎯 Goal: Become a **Software Engineer**
-- ⚡ Love building real-world projects
-- 📍 India  
+- 💻 Working as a **Full Stack Java Developer at BotMakers**
+- ⚙️ Skilled in **Java, JDBC, Servlets, JSP & Web Development**
+- 🌐 Frontend: HTML, CSS, JavaScript
+- 🛢️ Database: MySQL
+- 🚀 Building real-world full stack applications
+- 🎯 Goal: Become a Software Engineer
+- 📍 India
 
 ---
 
