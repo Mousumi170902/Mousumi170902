@@ -1,3 +1,6 @@
+<!-- 🔥 CUSTOM BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00F7FF&height=220&section=header&text=Mousumi%20Das%20%7C%20Full%20Stack%20Developer&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+
 <h1 align="center">Hey 👋 I'm Mousumi Das</h1>
 <h3 align="center">🚀 Future Software Engineer | Full Stack Developer</h3>
 
@@ -10,7 +13,7 @@
 ## 🧠 About Me
 - 💻 Passionate about **Web Development**
 - 🚀 Currently learning **Full Stack (MERN)**
-- 🎯 Goal: Crack top tech company
+- 🎯 Goal: Become a **Software Engineer**
 - ⚡ Love building real-world projects
 - 📍 India  
 
@@ -33,13 +36,13 @@
 - Education platform concept  
 
 ### 🔹 OCTANET Project
-- Frontend based UI project  
+- Frontend UI project  
 
 ---
 
-## 📸 Project Preview (Add screenshots later)
+## 📸 Project Preview
 <p align="center">
-  <img src="https://via.placeholder.com/400x200?text=Project+Preview" />
+  <img src="https://via.placeholder.com/400x200?text=Your+Project+Screenshot+Here" />
 </p>
 
 ---
@@ -59,7 +62,7 @@
 
 ---
 
-## 🏆 Achievements & Activity
+## 🏆 Achievements
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Mousumi170902&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
