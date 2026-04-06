@@ -1,50 +1,83 @@
-<h1 align="center">Hi 👋, I'm Mousumi Das</h1>
-<h3 align="center">🚀 Aspiring Software Developer | Web Dev Learner</h3>
+<h1 align="center">Hey 👋 I'm Mousumi Das</h1>
+<h3 align="center">🚀 Future Software Engineer | Full Stack Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Passionate+Web+Developer;Always+Learning+New+Things;Future+Software+Engineer" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Developer;JavaScript+Learner;Building+Cool+Projects;Always+Learning+🚀" />
 </p>
 
 ---
 
-## 👩‍💻 About Me
-- 💻 I’m learning **Full Stack Development**
-- 🌱 Currently improving in **JavaScript & Node.js**
-- 🎯 Goal: Become a **Software Engineer**
-- 📍 India
+## 🧠 About Me
+- 💻 Passionate about **Web Development**
+- 🚀 Currently learning **Full Stack (MERN)**
+- 🎯 Goal: Crack top tech company
+- ⚡ Love building real-world projects
+- 📍 India  
 
 ---
 
 ## 🛠️ Tech Stack
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,java" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,java,git,github" />
 </p>
 
 ---
 
-## 📌 Projects
-- 🔹 **OCTANET Project**  
-- 🔹 **Disaster Management System**  
-- 🔹 **Shiksha Setu**  
+## 🚀 Featured Projects
+
+### 🔹 Disaster Management System
+- Emergency alerts system  
+- Resource management  
+
+### 🔹 Shiksha Setu
+- Education platform concept  
+
+### 🔹 OCTANET Project
+- Frontend based UI project  
+
+---
+
+## 📸 Project Preview (Add screenshots later)
+<p align="center">
+  <img src="https://via.placeholder.com/400x200?text=Project+Preview" />
+</p>
 
 ---
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mousumi170902&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mousumi170902&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mousumi170902&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mousumi170902&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mousumi170902&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 Achievements & Activity
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Mousumi170902&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
 ---
 
 ## 🌐 Connect with Me
-<p>
-<a href="https://github.com/Mousumi170902">GitHub</a>
+<p align="center">
+  <a href="https://github.com/Mousumi170902">
+    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
 ---
 
-⭐ **Keep Learning | Keep Building**
+## 💡 Quote
+> "Consistency is more important than perfection."
+
+---
+
+⭐ **If you like my work, give a star!**
