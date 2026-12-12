@@ -1,8 +1,11 @@
 <!-- ===================== HEADER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=210&section=header&text=Mousumi%20Das&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=20&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F2027,50:203A43,100:00C9FF&height=250&section=header&text=Mousumi%20Das&fontSize=64&fontColor=ffffff&fontAlignY=33&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=20&descAlignY=53" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&height=45&lines=Software+Engineer+%40+I+Design+My+Life+%F0%9F%9A%80;Python+%E2%80%A2+JavaScript+%E2%80%A2+Java;Frappe+%2F+ERPNext+%E2%80%A2+REST+APIs+%E2%80%A2+MySQL;React+%E2%80%A2+Node.js+%E2%80%A2+Spring+Boot;Exploring+Agentic+AI+%26+Power+BI+%E2%9C%A8" alt="Typing SVG"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=650&height=45&lines=Software+Engineer+%40+I+Design+My+Life+%F0%9F%9A%80;Python+%E2%80%A2+JavaScript+%E2%80%A2+Java;Frappe+%2F+ERPNext+%E2%80%A2+REST+APIs+%E2%80%A2+MySQL;React+%E2%80%A2+Node.js+%E2%80%A2+Spring+Boot;Exploring+Agentic+AI+%26+Power+BI+%E2%9C%A8&color=00E5FF"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=650&height=45&lines=Software+Engineer+%40+I+Design+My+Life+%F0%9F%9A%80;Python+%E2%80%A2+JavaScript+%E2%80%A2+Java;Frappe+%2F+ERPNext+%E2%80%A2+REST+APIs+%E2%80%A2+MySQL;React+%E2%80%A2+Node.js+%E2%80%A2+Spring+Boot;Exploring+Agentic+AI+%26+Power+BI+%E2%9C%A8&color=0077B6" alt="Typing SVG"/>
+  </picture>
 </p>
 
 <p align="center">
@@ -187,7 +190,10 @@ My personal portfolio website, built with React and deployed on Vercel.
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1200&color=00E5FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+Let's+build+something+great+together+%F0%9F%A4%9D" alt="Thanks for visiting"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1500&center=true&vCenter=true&width=700&height=40&lines=Let's+build+something+great+together+%F0%9F%A4%9D&color=00E5FF"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1500&center=true&vCenter=true&width=700&height=40&lines=Let's+build+something+great+together+%F0%9F%A4%9D&color=0077B6" alt="Let's build something great together"/>
+  </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:203A43,100:0F2027&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F2027,50:203A43,100:00C9FF&height=170&section=footer&text=Thanks%20for%20visiting!&fontSize=34&fontColor=ffffff&fontAlignY=72" width="100%"/>
