@@ -1,5 +1,5 @@
 <!-- ===================== HEADER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F2027,50:203A43,100:00C9FF&height=250&section=header&text=Mousumi%20Das&fontSize=64&fontColor=ffffff&fontAlignY=33&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=20&descAlignY=53" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F2027,50:203A43,100:00C9FF&height=310&section=header&text=Mousumi%20Das&fontSize=64&fontColor=ffffff&fontAlignY=31&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=20&descAlignY=49" width="100%"/>
 
 <p align="center">
   <picture>
@@ -196,4 +196,4 @@ My personal portfolio website, built with React and deployed on Vercel.
   </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F2027,50:203A43,100:00C9FF&height=170&section=footer&text=Thanks%20for%20visiting!&fontSize=34&fontColor=ffffff&fontAlignY=72" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F2027,50:203A43,100:00C9FF&height=220&section=footer&text=Thanks%20for%20visiting!&fontSize=32&fontColor=ffffff&fontAlignY=76" width="100%"/>
