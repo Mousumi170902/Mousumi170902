@@ -161,9 +161,9 @@ Learning management system for Admin, Instructor and Student roles, with JWT sec
 <td width="50%" valign="top">
 
 ### 🌐 Portfolio
-My personal portfolio website, built with React and deployed on Vercel.
+Space-themed personal portfolio with a canvas starfield and scroll animations, built with Vite and deployed on Vercel.
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
 
 <a href="https://github.com/Mousumi170902/Portfolio"><img src="https://img.shields.io/badge/View%20Code-0F2027?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://portfolio-lemon-nine-98.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
 
