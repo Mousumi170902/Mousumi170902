@@ -128,8 +128,8 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 <tr>
 <td width="50%" valign="top">
 
-### 🏆 BotLeague
-Tournament platform with team creation, tournament registration and leaderboards.
+### 🤖 BotLeague
+Player registration, login (Google sign-in) and profile portal for BotLeague, India's robotics competition league.
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white"/>
 
@@ -151,7 +151,7 @@ Authentication with role-based access control, separate Java backend and TypeScr
 <td width="50%" valign="top">
 
 ### 📚 Shiksha Setu
-Learning management system for Admin, Instructor and Student roles, with JWT security and AI course recommendations.
+Learning management system for Admin, Mentor and Student roles: 31 JWT-secured REST endpoints, course booking, payments and file uploads.
 
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
 
