@@ -139,7 +139,9 @@ Real-time helpdesk and ticketing system: requesters raise tickets, managers appr
 
 <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=claude&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
 
-<a href="https://github.com/Mousumi170902/flowdesk-ai-helpdesk"><img src="https://img.shields.io/badge/View%20Code-0F2027?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Mousumi170902/flowdesk-ai-helpdesk"><img src="https://img.shields.io/badge/View%20Code-0F2027?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://flowdesk-mco2.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=render&logoColor=black"/></a>
+
+<sub>The demo runs on free hosting: the first load after a quiet spell takes about a minute, and the AI features are off.</sub>
 
 </td>
 </tr>
