@@ -100,7 +100,7 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
   </tr>
   <tr>
     <td align="center"><b>⚙️ Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,spring&theme=dark" height="44"/>&nbsp;
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi&theme=dark" height="44"/>&nbsp;
       <img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white" height="34"/>
       <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" height="34"/></td>
   </tr>
@@ -110,7 +110,7 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
   </tr>
   <tr>
     <td align="center"><b>🧰 Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,postman,linux,vscode,vercel&theme=dark" height="44"/></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,linux,vscode,vercel&theme=dark" height="44"/></td>
   </tr>
   <tr>
     <td align="center"><b>🌱 Exploring</b></td>
@@ -125,6 +125,24 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 <h2>🚀 Featured Projects</h2>
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🎫 FlowDesk: AI-Powered IT Helpdesk
+Real-time helpdesk and ticketing system: requesters raise tickets, managers approve sensitive requests, agents resolve them against SLA deadlines, and every change shows up live. AI suggests each new ticket's category and priority, and an AI analyst answers questions about the data and shows the SQL it ran.
+
+<a href="https://github.com/Mousumi170902/flowdesk-ai-helpdesk"><img src="https://raw.githubusercontent.com/Mousumi170902/flowdesk-ai-helpdesk/main/docs/screenshots/manager-dashboard.png" alt="FlowDesk manager dashboard" width="100%"/></a>
+
+- Approval workflow as a state machine, role-based access for 4 roles, rotating refresh tokens with reuse detection
+- Live notifications and team presence with Socket.IO, and an SLA monitor that warns before deadlines
+- 75+ automated tests, Docker Compose for the whole stack, and GitHub Actions CI
+
+<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=claude&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+
+<a href="https://github.com/Mousumi170902/flowdesk-ai-helpdesk"><img src="https://img.shields.io/badge/View%20Code-0F2027?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
