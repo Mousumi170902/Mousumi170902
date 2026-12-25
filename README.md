@@ -41,6 +41,14 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 <img src="assets/impact.svg" alt="80+ REST API integrations, 85+ DocTypes and workflows, 65+ reports and dashboards, 20+ automation scripts" width="100%"/>
 
 <!-- ===================== EXPERIENCE ===================== -->
+<img src="assets/title-journey.svg" alt="The road so far" width="100%"/>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/journey-m.svg">
+  <img src="assets/journey.svg" alt="The road so far. 2020 to 2024: B.Tech in Computer Science (Data Science). 2025: PG-DAC at C-DAC Bengaluru and full-stack internship at BotMakers. 2026 to now: Software Engineer at I Design My Life." width="100%"/>
+</picture>
+
+
 <img src="assets/title-experience.svg" alt="Experience" width="100%"/>
 
 <table>
