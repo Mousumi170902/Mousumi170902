@@ -22,7 +22,7 @@
 </p>
 
 <!-- ===================== ABOUT ===================== -->
-<h2>👩‍💻 About Me</h2>
+<img src="assets/title-about.svg" alt="About me" width="100%"/>
 
 I'm a **Software Engineer at I Design My Life** who enjoys turning business processes into clean, automated software. I work across the stack, from **REST APIs and databases** to **responsive front ends**.
 
@@ -36,19 +36,12 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 <img src="assets/pipeline.svg" alt="Data flows from app to REST API, ERPNext, database and reports" width="100%"/>
 
 <!-- ===================== IMPACT ===================== -->
-<h2>📈 Impact at Work</h2>
+<img src="assets/title-impact.svg" alt="Impact at work" width="100%"/>
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h1>80+</h1><sub><b>REST API<br/>integrations</b></sub></td>
-    <td align="center" width="25%"><h1>85+</h1><sub><b>DocTypes &amp;<br/>workflows</b></sub></td>
-    <td align="center" width="25%"><h1>65+</h1><sub><b>Reports &amp;<br/>dashboards</b></sub></td>
-    <td align="center" width="25%"><h1>20+</h1><sub><b>Automation<br/>scripts</b></sub></td>
-  </tr>
-</table>
+<img src="assets/impact.svg" alt="80+ REST API integrations, 85+ DocTypes and workflows, 65+ reports and dashboards, 20+ automation scripts" width="100%"/>
 
 <!-- ===================== EXPERIENCE ===================== -->
-<h2>💼 Experience</h2>
+<img src="assets/title-experience.svg" alt="Experience" width="100%"/>
 
 <table>
 <tr>
@@ -85,42 +78,31 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 </table>
 
 <!-- ===================== TECH STACK ===================== -->
-<h2>🛠️ Tech Stack</h2>
+<img src="assets/title-stack.svg" alt="Tech stack" width="100%"/>
 
-<table align="center">
-  <tr>
-    <td align="center" width="130"><b>💻 Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark" height="44"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🎨 Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,angular,tailwind,bootstrap,vite&theme=dark" height="44"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>⚙️ Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi&theme=dark" height="44"/>&nbsp;
-      <img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white" height="34"/>
-      <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" height="34"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🗄️ Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&theme=dark" height="44"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧰 Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,linux,vscode,vercel&theme=dark" height="44"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🌱 Exploring</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Agentic%20AI-0B1020?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRjdGRiI%2BPHBhdGggZD0iTTEyIDEuNWwyLjQgNy4xTDIxLjUgMTFsLTcuMSAyLjRMMTIgMjAuNWwtMi40LTcuMUwyLjUgMTFsNy4xLTIuNHoiLz48Y2lyY2xlIGN4PSIxOS41IiBjeT0iMTkuNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjQuNSIgY3k9IjQiIHI9IjEuNSIvPjwvc3ZnPg%3D%3D" height="34"/>
-      <img src="https://img.shields.io/badge/Power%20BI-0B1020?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0LjUiIGhlaWdodD0iOSIgcng9IjEiIGZpbGw9IiNGMkM4MTEiLz48cmVjdCB4PSI5Ljc1IiB5PSI3IiB3aWR0aD0iNC41IiBoZWlnaHQ9IjE0IiByeD0iMSIgZmlsbD0iI0YyQzgxMSIvPjxyZWN0IHg9IjE2LjUiIHk9IjMiIHdpZHRoPSI0LjUiIGhlaWdodD0iMTgiIHJ4PSIxIiBmaWxsPSIjRjJDODExIi8%2BPC9zdmc%2B" height="34"/>
-    </td>
-  </tr>
-</table>
+<img src="assets/skills.svg" alt="Python, JavaScript, TypeScript, Java, SQL, Frappe, ERPNext, REST APIs, JWT, Node.js, Express, Spring Boot, React, Angular, Tailwind, HTML5, CSS3, Vite, MySQL, PostgreSQL, MongoDB, Firebase, Git, Docker, Postman, Linux, Power BI, Agentic AI" width="100%"/>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,angular,tailwind,bootstrap,vite,nodejs,express,spring,fastapi,mysql,postgres,mongodb,firebase,git,github,githubactions,docker,postman,linux,vscode,vercel&theme=dark&perline=14" alt="Tool icons"/></p>
 
 <!-- ===================== PROJECTS ===================== -->
-<h2>🚀 Featured Projects</h2>
+<img src="assets/title-projects.svg" alt="Featured projects" width="100%"/>
+
+<p align="center">
+  <a href="https://flowdesk-mco2.onrender.com"><img src="assets/card-flowdesk.svg" alt="FlowDesk: AI-powered IT helpdesk, live demo" width="49%"/></a>
+  <a href="https://api-integration-monitor.vercel.app"><img src="assets/card-monitor.svg" alt="API Integration Monitor, live demo" width="49%"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Mousumi170902/shiksha_Setu"><img src="assets/card-shiksha.svg" alt="Shiksha Setu: learning management system, code" width="49%"/></a>
+  <a href="https://github.com/Mousumi170902/Botleague"><img src="assets/card-botleague.svg" alt="BotLeague player portal, code" width="49%"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Mousumi170902/auth-rbac-assignment"><img src="assets/card-auth.svg" alt="Auth and RBAC, code" width="49%"/></a>
+  <a href="https://portfolio-lemon-nine-98.vercel.app"><img src="assets/card-portfolio.svg" alt="Portfolio, live site" width="49%"/></a>
+</p>
+
+<details>
+<summary><b>📖 More about these projects (details, code and demo links)</b></summary>
+<br/>
 
 <table>
 <tr>
@@ -205,15 +187,14 @@ Personal portfolio with a 3D background that changes shape as you scroll. Built 
 </tr>
 </table>
 
+</details>
+
 <!-- ===================== STATS ===================== -->
-<h2>📊 GitHub Analytics</h2>
+<img src="assets/title-activity.svg" alt="GitHub activity" width="100%"/>
 
 <p align="center">
   <img height="175" src="https://streak-stats.demolab.com/?user=Mousumi170902&hide_border=true&background=0B1020&ring=3EE6C4&fire=FF6F61&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=3EE6C4&sideLabels=3EE6C4&dates=9BA9B4&stroke=1D2A4A" alt="GitHub streak"/>
 </p>
-
-<!-- ===================== SNAKE ===================== -->
-<h2>🐍 Contribution Snake</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mousumi170902/Mousumi170902/output/github-snake-dark.svg"/>
