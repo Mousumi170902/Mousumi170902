@@ -1,17 +1,17 @@
 <!-- ===================== HEADER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F2027,50:203A43,100:00C9FF&height=310&section=header&text=Mousumi%20Das&fontSize=64&fontColor=ffffff&fontAlignY=31&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=20&descAlignY=49" width="100%"/>
+<a href="https://portfolio-lemon-nine-98.vercel.app"><img src="assets/header.svg" alt="Mousumi Das, Software Engineer. Business systems don't talk. I connect them." width="100%"/></a>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=650&height=45&lines=Software+Engineer+%40+I+Design+My+Life+%F0%9F%9A%80;Python+%E2%80%A2+JavaScript+%E2%80%A2+Java;Frappe+%2F+ERPNext+%E2%80%A2+REST+APIs+%E2%80%A2+MySQL;React+%E2%80%A2+Node.js+%E2%80%A2+Spring+Boot;Exploring+Agentic+AI+%26+Power+BI+%E2%9C%A8&color=00E5FF"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=650&height=45&lines=Software+Engineer+%40+I+Design+My+Life+%F0%9F%9A%80;Python+%E2%80%A2+JavaScript+%E2%80%A2+Java;Frappe+%2F+ERPNext+%E2%80%A2+REST+APIs+%E2%80%A2+MySQL;React+%E2%80%A2+Node.js+%E2%80%A2+Spring+Boot;Exploring+Agentic+AI+%26+Power+BI+%E2%9C%A8&color=3EE6C4"/>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=650&height=45&lines=Software+Engineer+%40+I+Design+My+Life+%F0%9F%9A%80;Python+%E2%80%A2+JavaScript+%E2%80%A2+Java;Frappe+%2F+ERPNext+%E2%80%A2+REST+APIs+%E2%80%A2+MySQL;React+%E2%80%A2+Node.js+%E2%80%A2+Spring+Boot;Exploring+Agentic+AI+%26+Power+BI+%E2%9C%A8&color=0077B6" alt="Typing SVG"/>
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mousumi170902&label=Profile%20Views&color=00C9FF&style=for-the-badge" alt="Profile views"/>
-  <img src="https://img.shields.io/badge/Open%20to-Opportunities-00E676?style=for-the-badge&labelColor=0F2027" alt="Open to opportunities"/>
-  <img src="https://img.shields.io/badge/Based%20in-Pune%2C%20India-FF6F61?style=for-the-badge&labelColor=0F2027" alt="Pune, India"/>
+  <img src="https://komarev.com/ghpvc/?username=Mousumi170902&label=Profile%20Views&color=3EE6C4&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-00E676?style=for-the-badge&labelColor=0B1020" alt="Open to opportunities"/>
+  <img src="https://img.shields.io/badge/Based%20in-Pune%2C%20India-FF6F61?style=for-the-badge&labelColor=0B1020" alt="Pune, India"/>
 </p>
 
 <p align="center">
@@ -22,9 +22,7 @@
 </p>
 
 <!-- ===================== ABOUT ===================== -->
-<h2>👩‍💻 About Me <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/></h2>
-
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="360" alt="Coding animation"/>
+<h2>👩‍💻 About Me</h2>
 
 I'm a **Software Engineer at I Design My Life** who enjoys turning business processes into clean, automated software. I work across the stack, from **REST APIs and databases** to **responsive front ends**.
 
@@ -35,7 +33,7 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 - 💬 Ask me about **ERPNext, REST APIs, React, Spring Boot**
 - ⚡ Motto: *Consistency is more important than perfection*
 
-<br clear="right"/>
+<img src="assets/pipeline.svg" alt="Data flows from app to REST API, ERPNext, database and reports" width="100%"/>
 
 <!-- ===================== IMPACT ===================== -->
 <h2>📈 Impact at Work</h2>
@@ -56,7 +54,7 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 <tr>
 <td width="100%">
 
-<img align="right" src="https://img.shields.io/badge/Feb%202026%20%E2%80%93%20Present-00C9FF?style=flat-square&labelColor=0F2027" alt="Feb 2026 – Present"/>
+<img align="right" src="https://img.shields.io/badge/Feb%202026%20%E2%80%93%20Present-3EE6C4?style=flat-square&labelColor=0B1020" alt="Feb 2026 – Present"/>
 
 ### 🚀 Software Engineer · I Design My Life
 
@@ -72,7 +70,7 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 <tr>
 <td width="100%">
 
-<img align="right" src="https://img.shields.io/badge/Nov%202025%20%E2%80%93%20Feb%202026-8A2BE2?style=flat-square&labelColor=0F2027" alt="Nov 2025 – Feb 2026"/>
+<img align="right" src="https://img.shields.io/badge/Nov%202025%20%E2%80%93%20Feb%202026-8A2BE2?style=flat-square&labelColor=0B1020" alt="Nov 2025 – Feb 2026"/>
 
 ### 💻 Full-Stack Developer Intern · BotMakers
 
@@ -115,8 +113,8 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
   <tr>
     <td align="center"><b>🌱 Exploring</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Agentic%20AI-0F2027?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRjdGRiI%2BPHBhdGggZD0iTTEyIDEuNWwyLjQgNy4xTDIxLjUgMTFsLTcuMSAyLjRMMTIgMjAuNWwtMi40LTcuMUwyLjUgMTFsNy4xLTIuNHoiLz48Y2lyY2xlIGN4PSIxOS41IiBjeT0iMTkuNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjQuNSIgY3k9IjQiIHI9IjEuNSIvPjwvc3ZnPg%3D%3D" height="34"/>
-      <img src="https://img.shields.io/badge/Power%20BI-0F2027?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0LjUiIGhlaWdodD0iOSIgcng9IjEiIGZpbGw9IiNGMkM4MTEiLz48cmVjdCB4PSI5Ljc1IiB5PSI3IiB3aWR0aD0iNC41IiBoZWlnaHQ9IjE0IiByeD0iMSIgZmlsbD0iI0YyQzgxMSIvPjxyZWN0IHg9IjE2LjUiIHk9IjMiIHdpZHRoPSI0LjUiIGhlaWdodD0iMTgiIHJ4PSIxIiBmaWxsPSIjRjJDODExIi8%2BPC9zdmc%2B" height="34"/>
+      <img src="https://img.shields.io/badge/Agentic%20AI-0B1020?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRjdGRiI%2BPHBhdGggZD0iTTEyIDEuNWwyLjQgNy4xTDIxLjUgMTFsLTcuMSAyLjRMMTIgMjAuNWwtMi40LTcuMUwyLjUgMTFsNy4xLTIuNHoiLz48Y2lyY2xlIGN4PSIxOS41IiBjeT0iMTkuNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjQuNSIgY3k9IjQiIHI9IjEuNSIvPjwvc3ZnPg%3D%3D" height="34"/>
+      <img src="https://img.shields.io/badge/Power%20BI-0B1020?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0LjUiIGhlaWdodD0iOSIgcng9IjEiIGZpbGw9IiNGMkM4MTEiLz48cmVjdCB4PSI5Ljc1IiB5PSI3IiB3aWR0aD0iNC41IiBoZWlnaHQ9IjE0IiByeD0iMSIgZmlsbD0iI0YyQzgxMSIvPjxyZWN0IHg9IjE2LjUiIHk9IjMiIHdpZHRoPSI0LjUiIGhlaWdodD0iMTgiIHJ4PSIxIiBmaWxsPSIjRjJDODExIi8%2BPC9zdmc%2B" height="34"/>
     </td>
   </tr>
 </table>
@@ -139,9 +137,25 @@ Real-time helpdesk and ticketing system: requesters raise tickets, managers appr
 
 <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=claude&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
 
-<a href="https://github.com/Mousumi170902/flowdesk-ai-helpdesk"><img src="https://img.shields.io/badge/View%20Code-0F2027?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://flowdesk-mco2.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=render&logoColor=black"/></a>
+<a href="https://github.com/Mousumi170902/flowdesk-ai-helpdesk"><img src="https://img.shields.io/badge/View%20Code-0B1020?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://flowdesk-mco2.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-3EE6C4?style=for-the-badge&logo=render&logoColor=black"/></a>
 
 <sub>The demo runs on free hosting: the first load after a quiet spell takes about a minute, and the AI features are off.</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔁 API Integration Monitor
+Keeps orders from getting lost when a partner API fails: every request is saved first, retried with backoff, protected by a circuit breaker and blocked from being sent twice.
+
+- Dashboard with incidents, API console, edit and resend, JWT roles for admin and viewer
+- In a local load test, 1,000 orders sent during an outage were all delivered once
+- The live demo runs in your browser with simulated partner services
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&logo=spring&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+
+<a href="https://api-integration-monitor.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-3EE6C4?style=for-the-badge&logo=vercel&logoColor=black"/></a>
 
 </td>
 </tr>
@@ -153,7 +167,7 @@ Player registration, login (Google sign-in) and profile portal for BotLeague, In
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white"/>
 
-<a href="https://github.com/Mousumi170902/Botleague"><img src="https://img.shields.io/badge/View%20Code-0F2027?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Mousumi170902/Botleague"><img src="https://img.shields.io/badge/View%20Code-0B1020?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -163,7 +177,7 @@ Authentication with role-based access control, separate Java backend and TypeScr
 
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
 
-<a href="https://github.com/Mousumi170902/auth-rbac-assignment"><img src="https://img.shields.io/badge/View%20Code-0F2027?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Mousumi170902/auth-rbac-assignment"><img src="https://img.shields.io/badge/View%20Code-0B1020?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
@@ -175,17 +189,17 @@ Learning management system for Admin, Mentor and Student roles: 31 JWT-secured R
 
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
 
-<a href="https://github.com/Mousumi170902/shiksha_Setu"><img src="https://img.shields.io/badge/View%20Code-0F2027?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Mousumi170902/shiksha_Setu"><img src="https://img.shields.io/badge/View%20Code-0B1020?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 🌐 Portfolio
-Space-themed personal portfolio with a canvas starfield and scroll animations, built with Vite and deployed on Vercel.
+Personal portfolio with a 3D background that changes shape as you scroll. Built with three.js and Vite, deployed on Vercel.
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
 
-<a href="https://github.com/Mousumi170902/Portfolio"><img src="https://img.shields.io/badge/View%20Code-0F2027?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://portfolio-lemon-nine-98.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://github.com/Mousumi170902/Portfolio"><img src="https://img.shields.io/badge/View%20Code-0B1020?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://portfolio-lemon-nine-98.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-3EE6C4?style=for-the-badge&logo=vercel&logoColor=black"/></a>
 
 </td>
 </tr>
@@ -195,8 +209,7 @@ Space-themed personal portfolio with a canvas starfield and scroll animations, b
 <h2>📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mousumi170902&layout=compact&hide_border=true&langs_count=6&hide=html&bg_color=0F2027&title_color=00E5FF&text_color=E6EDF3" alt="Top languages"/>
-  <img height="175" src="https://streak-stats.demolab.com/?user=Mousumi170902&hide_border=true&background=0F2027&ring=00E5FF&fire=FF6F61&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=00E5FF&sideLabels=00E5FF&dates=9BA9B4&stroke=203A43" alt="GitHub streak"/>
+  <img height="175" src="https://streak-stats.demolab.com/?user=Mousumi170902&hide_border=true&background=0B1020&ring=3EE6C4&fire=FF6F61&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=3EE6C4&sideLabels=3EE6C4&dates=9BA9B4&stroke=1D2A4A" alt="GitHub streak"/>
 </p>
 
 <!-- ===================== SNAKE ===================== -->
@@ -209,11 +222,5 @@ Space-themed personal portfolio with a canvas starfield and scroll animations, b
 </picture>
 
 <!-- ===================== FOOTER ===================== -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1500&center=true&vCenter=true&width=700&height=40&lines=Let's+build+something+great+together+%F0%9F%A4%9D&color=00E5FF"/>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1500&center=true&vCenter=true&width=700&height=40&lines=Let's+build+something+great+together+%F0%9F%A4%9D&color=0077B6" alt="Let's build something great together"/>
-  </picture>
-</p>
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F2027,50:203A43,100:00C9FF&height=220&section=footer&text=Thanks%20for%20visiting!&fontSize=32&fontColor=ffffff&fontAlignY=76" width="100%"/>
+<img src="assets/footer.svg" alt="Let's build something together" width="100%"/>
