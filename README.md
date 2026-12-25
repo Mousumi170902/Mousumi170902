@@ -193,7 +193,7 @@ Personal portfolio with a 3D background that changes shape as you scroll. Built 
 <img src="assets/title-activity.svg" alt="GitHub activity" width="100%"/>
 
 <p align="center">
-  <img height="175" src="https://streak-stats.demolab.com/?user=Mousumi170902&hide_border=true&background=0B1020&ring=3EE6C4&fire=FF6F61&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=3EE6C4&sideLabels=3EE6C4&dates=9BA9B4&stroke=1D2A4A" alt="GitHub streak"/>
+  <img height="175" src="https://streak-stats.demolab.com/?user=Mousumi170902&hide_border=true&background=0B1020&ring=3EE6C4&fire=FF6F61&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=3EE6C4&sideLabels=3EE6C4&dates=9BA9B4&stroke=1D2A4A&currStreakNum=E6EAF5" alt="GitHub streak"/>
 </p>
 
 <picture>
