@@ -100,7 +100,7 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
   <a href="https://api-integration-monitor.vercel.app"><img src="assets/card-monitor.svg" alt="API Integration Monitor, live demo" width="49%"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Mousumi170902/shiksha_Setu"><img src="assets/card-shiksha.svg" alt="Shiksha Setu: learning management system, code" width="49%"/></a>
+  <a href="https://shiksha-setu-one.vercel.app"><img src="assets/card-shiksha.svg" alt="Shiksha Setu: learning management system, live demo" width="49%"/></a>
   <a href="https://github.com/Mousumi170902/Botleague"><img src="assets/card-botleague.svg" alt="BotLeague player portal, code" width="49%"/></a>
 </p>
 <p align="center">
@@ -179,7 +179,7 @@ Learning management system for Admin, Mentor and Student roles: 31 JWT-secured R
 
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
 
-<a href="https://github.com/Mousumi170902/shiksha_Setu"><img src="https://img.shields.io/badge/View%20Code-0B1020?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Mousumi170902/shiksha_Setu"><img src="https://img.shields.io/badge/View%20Code-0B1020?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://shiksha-setu-one.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-3EE6C4?style=for-the-badge&logo=render&logoColor=black"/></a>
 
 </td>
 <td width="50%" valign="top">

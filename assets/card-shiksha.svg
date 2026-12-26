@@ -9,5 +9,5 @@
 <text x="32" y="78" font-size="36" fill="#e9eefb" style="font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-weight="800">Shiksha Setu</text>
 <text x="32" y="116" font-size="17" fill="#a3adc6" style="font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" >Learning management system</text>
 <text x="32" y="222" font-size="14" fill="#ffb454" style="font-family:ui-monospace,Consolas,'Courier New',monospace" >Spring Boot · JWT · MySQL</text>
-<text x="32" y="252" font-size="15" fill="#e9eefb" style="font-family:ui-monospace,Consolas,'Courier New',monospace" >View code →</text>
+<text x="32" y="252" font-size="15" fill="#e9eefb" style="font-family:ui-monospace,Consolas,'Courier New',monospace" >Live demo →</text>
 </svg>
