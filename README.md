@@ -96,6 +96,9 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 <img src="assets/title-projects.svg" alt="Featured projects" width="100%"/>
 
 <p align="center">
+  <a href="https://github.com/Mousumi170902/chipshala"><img src="assets/card-chipshala.svg" alt="ChipShala: a chip design studio in the browser, code" width="99%"/></a>
+</p>
+<p align="center">
   <a href="https://flowdesk-mco2.onrender.com"><img src="assets/card-flowdesk.svg" alt="FlowDesk: AI-powered IT helpdesk, live demo" width="49%"/></a>
   <a href="https://api-integration-monitor.vercel.app"><img src="assets/card-monitor.svg" alt="API Integration Monitor, live demo" width="49%"/></a>
 </p>
@@ -113,6 +116,24 @@ I'm a **Software Engineer at I Design My Life** who enjoys turning business proc
 <br/>
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔲 ChipShala: Chip Design Studio in the Browser
+Learn and build a chip in one web app: write Verilog, simulate it, turn it into logic gates, place and route them, read a timing report and look at the finished chip in 3D.
+
+<a href="https://github.com/Mousumi170902/chipshala"><img src="https://raw.githubusercontent.com/Mousumi170902/chipshala/main/docs/home.png" alt="ChipShala home page with a chip in 3D" width="100%"/></a>
+
+- Parser, synthesiser, placer, router and static timing analysis written from scratch in Java
+- Tests build 250 random circuits and check that the gates always agree with the code
+- 10 lessons checked automatically, a command console in the style of chip tools, and 3D views made with Three.js
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+
+<a href="https://github.com/Mousumi170902/chipshala"><img src="https://img.shields.io/badge/View%20Code-0B1020?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
